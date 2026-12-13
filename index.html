@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>白银之城 兑换码总站 · SILVERPALACE1214 官方确认码与开服福利（2026.12.14 公测）</title>
-<meta name="description" content="《白银之城 Silver Palace》兑换码汇总：官方前瞻直播确认的 SILVERPALACE1214（12.14 开服后—12.21 23:59），以及待验证码 SILVERPALACE1217。含奖励清单、兑换入口、有效期时间轴与开服福利总账，逐条标注来源与核实状态。">
-<meta name="keywords" content="白银之城,Silver Palace,兑换码,礼包码,SILVERPALACE1214,SILVERPALACE1217,公测福利,12月14日">
+<title>白银之城 兑换码总站 · SILVERPALACE1214 与开服攻略（2026.12.14 公测）</title>
+<meta name="description" content="《白银之城 Silver Palace》兑换码汇总：官方前瞻直播确认的 SILVERPALACE1214（12.14 开服后—12.21 23:59），以及待验证码 SILVERPALACE1217。含奖励清单、兑换入口、有效期时间轴、开服福利总账与首周开服攻略，逐条标注来源与核实状态。">
+<meta name="keywords" content="白银之城,Silver Palace,兑换码,礼包码,SILVERPALACE1214,SILVERPALACE1217,公测福利,开服攻略,抽卡规划,12月14日">
 <meta name="theme-color" content="#0a0d14">
 <meta property="og:type" content="website">
 <meta property="og:title" content="白银之城 兑换码总站 · SILVERPALACE1214">
@@ -262,6 +262,71 @@ h1 span{display:block;font-size:clamp(11px,1.5vw,13px);letter-spacing:.62em;colo
 .step p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.85}
 .step code{font-family:var(--mono);font-size:12.5px;color:var(--gold-soft);background:none;padding:0;border-bottom:1px dotted rgba(216,181,89,.45);white-space:nowrap}
 
+
+/* ===== 开服攻略 ==== */
+.guide-block{margin-top:46px}
+.guide-block:first-of-type{margin-top:0}
+.guide-h{display:flex;align-items:baseline;gap:14px;margin:0 0 18px;flex-wrap:wrap}
+.guide-h h3{font-family:var(--serif);font-size:20px;letter-spacing:.06em;color:#f2ebdb;margin:0;font-weight:600}
+.guide-h span{font-size:9.5px;letter-spacing:.24em;color:var(--muted-2);text-transform:uppercase}
+.badge{font-size:9.5px;letter-spacing:.14em;padding:3px 7px;border:1px solid rgba(255,255,255,.14);color:var(--muted);white-space:nowrap;font-family:var(--sans)}
+.badge.official{border-color:rgba(93,166,128,.5);color:#8fd0ae}
+.badge.test{border-color:rgba(216,181,89,.45);color:var(--gold)}
+.badge.guess{border-color:rgba(179,69,63,.45);color:#d98b86}
+
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
+.check{display:flex;gap:13px;align-items:flex-start;padding:16px 18px;background:rgba(14,20,30,.92);cursor:pointer;transition:background .25s}
+.check:hover{background:rgba(22,30,44,.96)}
+.check input{appearance:none;-webkit-appearance:none;width:17px;height:17px;border:1px solid rgba(216,181,89,.5);margin:2px 0 0;flex:0 0 auto;position:relative;cursor:pointer;background:rgba(0,0,0,.3)}
+.check input:checked{background:var(--gold);border-color:var(--gold)}
+.check input:checked::after{content:"";position:absolute;left:5px;top:2px;width:4px;height:8px;border:solid #1b1408;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.check .n{font-family:var(--mono);font-size:10px;color:var(--muted-2);padding-top:3px;flex:0 0 auto}
+.check b{display:block;font-size:13.5px;color:#e8e1d2;font-weight:500;letter-spacing:.02em;margin-bottom:3px}
+.check small{display:block;font-size:11.5px;color:var(--muted-2);line-height:1.7}
+.check input:checked ~ div b{color:var(--muted-2);text-decoration:line-through;text-decoration-color:rgba(216,181,89,.5)}
+
+.pools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pool{border:1px solid var(--line-soft);padding:20px;background:linear-gradient(160deg,rgba(20,27,40,.92),rgba(12,16,24,.96));position:relative}
+.pool .p-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pool h4{margin:0;font-family:var(--serif);font-size:16px;color:#efe7d6;letter-spacing:.04em}
+.pool .pity{font-family:var(--mono);font-size:22px;color:var(--gold);white-space:nowrap}
+.pool .pity small{font-size:10px;color:var(--muted-2);margin-left:3px;font-family:var(--sans)}
+.pool .p-tag{font-size:9.5px;letter-spacing:.18em;color:var(--muted-2);text-transform:uppercase;margin-top:4px}
+.pool ul{list-style:none;padding:0;margin:14px 0 0;font-size:12.5px;color:var(--muted)}
+.pool li{padding:5px 0 5px 12px;position:relative;line-height:1.75}
+.pool li::before{content:"";position:absolute;left:0;top:12px;width:4px;height:4px;transform:rotate(45deg);background:var(--gold-deep)}
+.pool .advice{margin-top:12px;padding-top:11px;border-top:1px dotted rgba(255,255,255,.1);font-size:12px;color:var(--paper-dim);line-height:1.8}
+.pool .advice b{color:var(--gold-soft);font-weight:600}
+
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trio .t{padding:20px;border:1px solid var(--line-soft);background:rgba(13,18,27,.72)}
+.trio .t em{font-style:normal;font-family:var(--mono);font-size:10px;color:var(--muted-2);letter-spacing:.2em}
+.trio .t h4{font-family:var(--serif);font-size:15.5px;color:var(--gold-soft);margin:8px 0 8px;letter-spacing:.04em}
+.trio .t p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.85}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{padding:22px;border:1px solid var(--line-soft);background:linear-gradient(160deg,rgba(19,26,38,.92),rgba(12,16,24,.96))}
+.card h4{margin:0 0 12px;font-family:var(--serif);font-size:16px;color:#efe7d6;letter-spacing:.04em;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.card p,.card li{font-size:12.5px;color:var(--muted);line-height:1.85}
+.card p{margin:0 0 8px}
+.card p:last-child{margin-bottom:0}
+.card ul{margin:0;padding-left:16px}
+.card li{margin-bottom:6px}
+.card li b{color:var(--paper-dim);font-weight:600}
+
+.lineups{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.lineup{border:1px solid var(--line-soft);padding:18px;background:rgba(13,18,27,.62)}
+.lineup h5{margin:0 0 10px;font-size:12.5px;color:var(--gold);letter-spacing:.08em;font-weight:500}
+.lineup .team{display:flex;flex-wrap:wrap;gap:6px}
+.lineup .team span{font-size:11.5px;padding:3px 9px;border:1px solid rgba(255,255,255,.14);color:#d5cfc1}
+.lineup p{margin:10px 0 0;font-size:11.5px;color:var(--muted-2);line-height:1.8}
+
+.pitfalls{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);counter-reset:p}
+.pit{background:rgba(14,20,30,.92);padding:15px 18px;display:flex;gap:14px;align-items:flex-start}
+.pit::before{counter-increment:p;content:counter(p);font-family:var(--serif);font-size:18px;color:rgba(216,181,89,.55);line-height:1}
+.pit div b{display:block;font-size:13px;color:#e6dfd0;font-weight:500;margin-bottom:3px}
+.pit div small{font-size:11.5px;color:var(--muted-2);line-height:1.7;display:block}
+
 /* ===== 时间轴 ==== */
 .timeline{position:relative;margin-top:10px;padding-left:0}
 .tl{list-style:none;margin:0;padding:0;position:relative}
@@ -374,11 +439,16 @@ footer{border-top:1px solid var(--line-soft);padding:46px 0 40px;position:relati
   .cd-cell{min-width:0;flex:1;padding:9px 4px}
   .cd-cell b{font-size:21px}
   .grid-rewards{grid-template-columns:1fr}
+  .checklist,.pools,.split,.lineups,.pitfalls{grid-template-columns:1fr}
+  .trio{grid-template-columns:1fr}
+  .check{padding:15px 16px}
   .file{padding:22px 18px 40px}
   .ticket{padding:26px 20px 22px}
   .seal{width:66px;height:66px;right:-14px;bottom:-22px}
   .seal b{font-size:12px}
   .mini b{font-size:11px}
+  .mini{padding:6px 9px;font-size:10px;gap:6px}
+  .mini .lbl{display:none}
   .lede{font-size:14.5px}
   h1 span{letter-spacing:.34em;font-size:10px}
   .btn{width:100%;justify-content:center}
@@ -413,10 +483,11 @@ footer{border-top:1px solid var(--line-soft);padding:46px 0 40px;position:relati
       <a href="#howto">兑换方法</a>
       <a href="#timeline">时限</a>
       <a href="#welfare">开服福利</a>
+      <a href="#guide">开服攻略</a>
       <a href="#faq">常见问题</a>
       <a href="#sources">来源</a>
     </nav>
-    <div class="mini"><span class="dot"></span>距开服 <b id="miniCd">--</b></div>
+    <div class="mini"><span class="dot"></span><span class="lbl">距开服</span> <b id="miniCd">--</b></div>
   </div>
 </header>
 
@@ -639,6 +710,184 @@ footer{border-top:1px solid var(--line-soft);padding:46px 0 40px;position:relati
   </div>
 </section>
 
+
+<!-- ===== 开服攻略 ===== -->
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Launch Guide</p>
+      <h2>开服攻略 · 首周作战手册</h2>
+      <p>按「先领、再抽、后养成」的顺序排。每条都标了来源：<span class="badge official">官方</span> 是公告与前瞻原文，<span class="badge test">测试服</span> 是一测二测与攻略站经验（公测可能调整），<span class="badge guess">推断</span> 是我们自己的判断。</p>
+    </div>
+
+    <!-- 60 分钟清单 -->
+    <div class="guide-block reveal">
+      <div class="guide-h">
+        <h3>开服 60 分钟：先做这 8 件</h3>
+        <span>Day One Checklist</span>
+      </div>
+      <div class="checklist">
+        <label class="check"><input type="checkbox" data-ck="0"><span class="n">01</span><div><b>10:50 先进游戏排队</b><small>公测 11:00 开服，提前进能抢到想要的角色 ID。<span class="badge guess">推断</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="1"><span class="n">02</span><div><b>过完开场，解锁邮箱</b><small>所有奖励都走游戏内邮件，邮箱没解锁就领不到。<span class="badge official">官方</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="2"><span class="n">03</span><div><b>输兑换码 SILVERPALACE1214</b><small>设置 → 账户 → 兑换码。12.21 23:59 截止，过期不补。<span class="badge official">官方</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="3"><span class="n">04</span><div><b>领预约里程碑邮件</b><small>四星「考狄莱·坏学生」、演绎弹 ×20、盎司 ×80000 等。<span class="badge official">官方</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="4"><span class="n">05</span><div><b>点开「十四日推演」第一天</b><small>14 天签到送五星馨西亚二世 + 专武「午间梦之谜」，断签会拖进度。<span class="badge official">官方</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="5"><span class="n">06</span><div><b>抽新手池「首演剧目」</b><small>50 抽内必得五星，抽完即关闭；用免费演绎弹，别用晶体换常驻抽。<span class="badge official">官方</span> <span class="badge guess">推断</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="6"><span class="n">07</span><div><b>清一次体力与空闲行程</b><small>两条资源各自有上限，第一天就别让它们溢出。<span class="badge test">测试服</span></small></div></label>
+        <label class="check"><input type="checkbox" data-ck="7"><span class="n">08</span><div><b>去网页领预抽卡道具</b><small>「疑案开幕」抽到的道具要在 12.29 10:00 前于活动页选角色领取，最多 6 件。<span class="badge official">官方</span></small></div></label>
+      </div>
+    </div>
+
+    <!-- 抽卡 -->
+    <div class="guide-block reveal">
+      <div class="guide-h">
+        <h3>抽卡：四个池子，别混着抽</h3>
+        <span>Pull Planning</span>
+      </div>
+      <div class="pools">
+        <div class="pool">
+          <div class="p-top"><h4>新手「首演剧目」</h4><div class="pity">50<small>抽</small></div></div>
+          <div class="p-tag">演绎弹 · 一次性</div>
+          <ul>
+            <li>50 抽内必得一名常驻五星，每 10 抽至少 1 个四星</li>
+            <li>抽满 50 抽后卡池关闭，不继承</li>
+            <li>五星候选含馨西亚二世，而签到也会送她</li>
+          </ul>
+          <div class="advice"><b>建议：</b>开局优先抽满，但只用免费演绎弹；抽到馨西亚重复会亏一个五星位，这是社区口径，公测以实际卡池为准。</div>
+        </div>
+        <div class="pool">
+          <div class="p-top"><h4>限定角色「限时剧目」</h4><div class="pity">100<small>抽</small></div></div>
+          <div class="p-tag">审视弹 · 当期「蝼蚁的复仇」</div>
+          <ul>
+            <li>至多 100 次破幕必得当期限定五星；中途歪出其他五星<b>不清空</b>进度</li>
+            <li>所有限时剧目共享保底计数，跨期继承</li>
+            <li>灰姑娘基础 0.4% / 综合 1.4%，4 星 UP：边沁、尔阁、法索</li>
+            <li>本期到 2027.1.4 11:59:59（服务器时间），她不会进常驻</li>
+          </ul>
+          <div class="advice"><b>建议：</b>要么不碰，要么攒够 100 抽再下。开服免费资源约 36 抽（审视弹 10 + 晶体 4200≈26 抽），缺口约 64 抽 ≈ 10240 晶体。</div>
+        </div>
+        <div class="pool">
+          <div class="p-top"><h4>限定动机「限时独白」</h4><div class="pity">80<small>抽</small></div></div>
+          <div class="p-tag">解谜弹 · 武器池</div>
+          <ul>
+            <li>至多 80 抽必得当期五星动机，不歪常驻</li>
+            <li>与角色池保底完全分开，进度不互通</li>
+          </ul>
+          <div class="advice"><b>建议：</b>主 C 确定长期用再抽；角色 + 专武最坏要按 180 抽预留。</div>
+        </div>
+        <div class="pool">
+          <div class="p-top"><h4>常驻角色 / 动机</h4><div class="pity">80<small>抽</small></div></div>
+          <div class="p-tag">恒常弹 / 洞察弹</div>
+          <ul>
+            <li>80 抽必得五星，但从常驻库随机，不能指定</li>
+            <li>抽出五星后计数重置</li>
+          </ul>
+          <div class="advice"><b>建议：</b>免费抽数用完即止，不要用晶体追常驻角色。</div>
+        </div>
+      </div>
+      <div class="note">
+        <p><b>换算口径：</b>160 反应釜晶体 = 1 抽（官方 1600 晶体≈10 抽的表述）。<b>不确定的：</b>演绎弹能否用于限定池，前瞻没写明——本站按保守口径把它算作常驻抽。</p>
+      </div>
+    </div>
+
+    <!-- 战斗 -->
+    <div class="guide-block reveal">
+      <div class="guide-h">
+        <h3>战斗：先练这三件事</h3>
+        <span>Combat Basics</span>
+      </div>
+      <div class="trio">
+        <div class="t">
+          <em>01</em>
+          <h4>黄圈格挡，红圈闪避</h4>
+          <p>黄色提示可格挡，成功格挡快速攒换人能量并反制；红色提示不能挡，必须横向闪。先练颜色反应，比背连招有用。</p>
+        </div>
+        <div class="t">
+          <em>02</em>
+          <h4>连切三次，开「连携爆发」</h4>
+          <p>普攻与格挡攒能量，最多 3 格。满 1 格即可切人放登场技；连续三次切换触发全队增益，持续 40 秒——这是主要输出窗口。</p>
+        </div>
+        <div class="t">
+          <em>03</em>
+          <h4>破盾 → 眩晕 → 处决</h4>
+          <p>精英与 Boss 带护盾，未破盾时伤害大减。护盾归零后进入虚弱，眩晕满可处决；侦探处决还能回血。</p>
+        </div>
+      </div>
+      <div class="note"><p><b>入门循环：</b>普攻 / 格挡攒能量 → 切破盾角色打满眩晕 → 虚弱期三连切开爆发 → 主力技能与处决收尾。技能后摇可以用闪避或切人取消。<span class="badge test">测试服</span></p></div>
+    </div>
+
+    <!-- 资源 -->
+    <div class="guide-block reveal">
+      <div class="guide-h">
+        <h3>资源：两条体力分开花</h3>
+        <span>Vitality &amp; Free Time</span>
+      </div>
+      <div class="split">
+        <div class="card">
+          <h4>体力（Vitality）</h4>
+          <ul>
+            <li><b>用途：</b>角色经验与突破材料、动机材料、案件复盘 Boss 领取。</li>
+            <li><b>原则：</b>每日清空，别囤；上限提升前囤体力最亏。</li>
+            <li><b>顺序：</b>先拉主力四人队的等级与关键技能，其他位置够用就行。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>空闲行程（Free Time）</h4>
+          <ul>
+            <li><b>用途：</b>咖啡厅打工、赛马、红藤博弈等都市玩法，产出古董币。</li>
+            <li><b>古董币：</b>能换材料、武器、抽卡道具与核心装备，是开荒最容易被跳过的资源引擎。</li>
+            <li><b>地产：</b>推进地产经营拿证券，买下地标产权后派驻角色挂机，被动产古董币。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note"><p><b>一条硬规矩：</b>反应釜晶体只留给限定角色池。常驻池没有定轨，晶体投进去等于随机；这是多站一致的建议。<span class="badge guess">推断</span></p></div>
+    </div>
+
+    <!-- 阵容 -->
+    <div class="guide-block reveal">
+      <div class="guide-h">
+        <h3>阵容：官方白送的一套就够开局</h3>
+        <span>Team Building</span>
+      </div>
+      <div class="card">
+        <h4>开服就能凑齐的三人 <span class="badge official">官方</span></h4>
+        <p>侦探（初始五星，双武器切换，兼具输出与探索扫描）+ 馨西亚二世（签到 14 天的五星，全队增伤与聚怪）+ 考狄莱·坏学生（预约里程碑四星）。这三人不吃抽卡运气，先把资源喂给侦探，馨西亚拿到后立刻补练。</p>
+        <div class="lineups">
+          <div class="lineup">
+            <h5>零氪 · 破盾控场队</h5>
+            <div class="team"><span>侦探</span><span>阿芙</span><span>尔阁</span><span>火枪萝莉</span></div>
+            <p>阿芙前排破盾 + 升龙拳强控，尔阁减速腐蚀，火枪萝莉远程挂火标记。容错高，适合推主线。</p>
+          </div>
+          <div class="lineup">
+            <h5>零氪 · 平稳续航队</h5>
+            <div class="team"><span>侦探</span><span>红蔷薇</span><span>阿芙</span><span>法索</span></div>
+            <p>红蔷薇绕后打断 Boss 大招并附灼烧，法索（四星）兜底回复。推图稳，上限略低。</p>
+          </div>
+        </div>
+        <p style="margin-top:14px"><b>配队原则：</b>2 输出 + 1 前排 + 1 辅助；资源只喂一队；当前版本火系反应覆盖率最高，开荒优先火队。<span class="badge test">测试服</span> 角色译名与数值以公测为准。</p>
+      </div>
+    </div>
+
+    <!-- 避坑 -->
+    <div class="guide-block reveal">
+      <div class="guide-h">
+        <h3>首周最容易踩的 8 个坑</h3>
+        <span>Common Mistakes</span>
+      </div>
+      <div class="pitfalls">
+        <div class="pit"><div><b>多线培养，战力断层</b><small>资源全倾斜给主力四人队，替补只保等级。</small></div></div>
+        <div class="pit"><div><b>卡探索度不肯走</b><small>先推主线解锁玩法与坐骑，再回头补收集。</small></div></div>
+        <div class="pit"><div><b>关键剧情直接确认</b><small>不可逆抉择前手动存档，序章就会遇到。</small></div></div>
+        <div class="pit"><div><b>忘记兑换码</b><small>12.21 23:59 截止，开服当天就输。</small></div></div>
+        <div class="pit"><div><b>手机端画质拉满</b><small>先降画质保帧率，看清前摇比看风景重要。</small></div></div>
+        <div class="pit"><div><b>体力 / 行程囤到溢出</b><small>双资源都有上限，每日清空。</small></div></div>
+        <div class="pit"><div><b>周常堆到最后一天</b><small>按日分摊，避免刷新前漏奖。</small></div></div>
+        <div class="pit"><div><b>用晶体抽常驻</b><small>常驻不能定轨，晶体只留给限定池。</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== FAQ ===== -->
 <section id="faq">
   <div class="wrap">
@@ -694,10 +943,16 @@ footer{border-top:1px solid var(--line-soft);padding:46px 0 40px;position:relati
       <div class="src"><em>08</em><a href="https://gachafans.com/silver-palace/news/launch-special-stream-recap" target="_blank" rel="noopener">GachaFans：Launch Special Stream Recap</a></div>
       <div class="src"><em>09</em><a href="https://www.silverpalacebuild.com/codes" target="_blank" rel="noopener">SilverPalaceBuild：Codes（仅 1 枚 active）</a></div>
       <div class="src"><em>10</em><a href="https://nerdschalk.com/silver-palace-code-redeem/" target="_blank" rel="noopener">Nerd's Chalk：SILVERPALACE1214 兑换说明</a></div>
+      <div class="src"><em>11</em><a href="https://m.weibo.cn/detail/5375244840739655" target="_blank" rel="noopener">官方微博：灰姑娘「蝼蚁的复仇」卡池与概率</a></div>
+      <div class="src"><em>12</em><a href="https://a.9game.cn/baiyinzhicheng/12192864.html" target="_blank" rel="noopener">九游：新手开荒前瞻攻略（卡池 / 都市 / 养成）</a></div>
+      <div class="src"><em>13</em><a href="https://pc.52pk.com/miji/7615362.shtml" target="_blank" rel="noopener">52PK：卡池机制与保底继承</a></div>
+      <div class="src"><em>14</em><a href="https://m.52pk.com/pc/miji/7615275.shtml" target="_blank" rel="noopener">52PK：开荒阵容与战斗入门</a></div>
+      <div class="src"><em>15</em><a href="https://www.9game.cn/baiyinzhicheng/12263197.html" target="_blank" rel="noopener">九游：开荒阵容推荐（零氪两套）</a></div>
+      <div class="src"><em>16</em><a href="https://www.silverpalacebuild.com/guides/beginner-guide" target="_blank" rel="noopener">SilverPalaceBuild：Beginner Guide（体力 / 地产）</a></div>
     </div>
     <p class="meta-foot reveal">
-      <b>核实时间：</b>2026-12-13 14:10（UTC+8）<br>
-      <b>更新记录：</b>2026-12-13 建站，收录 2 枚码（1 确认 / 1 待验证）；12-14 开服后补实测结果。
+      <b>核实时间：</b>2026-12-13 14:35（UTC+8）<br>
+      <b>更新记录：</b>2026-12-13 建站，收录 2 枚码（1 确认 / 1 待验证）；同日新增「开服攻略」，来源增至 16 条；12-14 开服后补实测结果。
     </p>
   </div>
 </section>
@@ -832,6 +1087,15 @@ footer{border-top:1px solid var(--line-soft);padding:46px 0 40px;position:relati
           btn.innerHTML = old;
         }, 2400);
       }
+    });
+  });
+
+  /* ---------- 开服清单记忆 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-ck]"), function(box){
+    var key = "sp-check-" + box.getAttribute("data-ck");
+    try { if (localStorage.getItem(key) === "1") box.checked = true; } catch(e){}
+    box.addEventListener("change", function(){
+      try { localStorage.setItem(key, box.checked ? "1" : "0"); } catch(e){}
     });
   });
 
