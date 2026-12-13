@@ -1,0 +1,20 @@
+{
+  "name": "兑换码 · 7 款游戏 50 枚码",
+  "short_name": "兑换码",
+  "description": "逐条标注奖励、有效期与出处的游戏兑换码库，附当前版本攻略。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0d14",
+  "theme_color": "#0a0d14",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230a0d14'/%3E%3Cpath d='M256 80l128 176-128 176-128-176z' fill='none' stroke='%23d8b559' stroke-width='14'/%3E%3Ctext x='256' y='300' font-family='Georgia,serif' font-size='120' fill='%23e8d9a8' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
