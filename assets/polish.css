@@ -38,3 +38,6 @@
   /* 桌面：底栏居中就够了，给一点环境反光 */
   .lbar{box-shadow:0 20px 48px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.05),inset 0 1px 0 rgba(255,255,255,.18)}
 }
+/* 卡片水印挪到右下角，避免压住标题 */
+.gcard .mk{top:auto;bottom:-6px;right:4px;font-size:36px;line-height:.86;color:rgba(216,181,89,.1);pointer-events:none}
+.gcard{overflow:hidden}

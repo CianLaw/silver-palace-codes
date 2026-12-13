@@ -1,5 +1,5 @@
 /* 极简离线壳：页面走网络优先，静态资源走缓存优先 */
-var C = 'cc-v1';
+var C = 'cc-v2';
 var ASSETS = ['./', 'index.html', 'assets/app.css', 'assets/polish.css', 'assets/app.js', 'assets/games-data.js', 'manifest.webmanifest'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
