@@ -1,0 +1,40 @@
+/* 液态玻璃底栏的精修层：更透、边缘更亮、按压反馈更实 */
+.lbar{
+  background:linear-gradient(180deg,rgba(26,33,45,.44),rgba(11,15,22,.56));
+  -webkit-backdrop-filter:blur(16px) saturate(200%) brightness(1.04);
+  backdrop-filter:blur(16px) saturate(200%) brightness(1.04);
+  box-shadow:
+    0 18px 42px rgba(0,0,0,.5),
+    0 4px 10px rgba(0,0,0,.32),
+    inset 0 1px 0 rgba(255,255,255,.18),
+    inset 0 -10px 18px rgba(0,0,0,.3);
+}
+.lbar::before{
+  background:
+    radial-gradient(78% 52% at var(--light,50%) -10%,rgba(255,255,255,.34),rgba(255,255,255,.07) 46%,transparent 74%),
+    linear-gradient(180deg,rgba(255,255,255,.06),transparent 38%);
+}
+.lbar::after{
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.1),
+    inset 0 0 22px rgba(216,181,89,.05);
+  background:linear-gradient(104deg,rgba(255,255,255,.1),transparent 20%,transparent 80%,rgba(255,255,255,.08));
+}
+.sel{
+  background:linear-gradient(180deg,rgba(244,236,214,.24),rgba(216,181,89,.13));
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.3),
+    inset 0 -6px 12px rgba(0,0,0,.2),
+    0 3px 12px rgba(0,0,0,.26);
+  transition:transform .46s cubic-bezier(.18,1.42,.32,1);
+}
+.tab:hover{color:#cfd6e2}
+.tab.on:hover{color:#f7eed2}
+.row:hover{border-color:rgba(216,181,89,.28);background:rgba(216,181,89,.045)}
+.gcard:hover{border-color:rgba(216,181,89,.34)}
+.chip:hover{color:#e2d8bd;border-color:rgba(216,181,89,.36)}
+.tk .cp:hover{background:rgba(216,181,89,.16)}
+@media(min-width:820px){
+  /* 桌面：底栏居中就够了，给一点环境反光 */
+  .lbar{box-shadow:0 20px 48px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.05),inset 0 1px 0 rgba(255,255,255,.18)}
+}
