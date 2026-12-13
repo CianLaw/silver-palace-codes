@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>全部兑换码 · 7 款游戏 50 枚（12.13 核验）</title>
+<meta name="description" content="7 款游戏共 50 枚兑换码速查表：奖励、有效期、A/B/C 核验级别一表看完，支持按游戏筛选与搜索。">
+<meta name="theme-color" content="#0a0d14">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/pg.css">
+</head>
+<body>
+<script>document.documentElement.className += " js";</script>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5l21 27-21 27L11 32z" fill="none" stroke="#d8b559" stroke-width="1.6"/><text x="32" y="38.5" font-family="Georgia,serif" font-size="13" fill="#e8d9a8" text-anchor="middle" letter-spacing="1">CC</text></svg>
+      <span><b>兑换码总站</b><small>Code Archive</small></span>
+    </a>
+    <nav class="nav"><a href="index.html">首页</a><a href="codes.html">全部兑换码</a><a href="index.html#verify">核验</a></nav>
+    <div class="mini"><span class="dot"></span><b>12.13</b> 核验</div>
+  </div>
+</header>
+<main id="top">
+<section class="g-head"><div class="wrap">
+  <div class="crumb"><a href="index.html">首页</a> / <span>全部兑换码</span></div>
+  <h1 class="g-title">全站速查</h1>
+  <div class="g-en">ALL CODES · 7 TITLES</div>
+  <p class="g-sub">共 <span id="total">50</span> 枚在库兑换码。点兑换码即复制；A＝官方公布且窗口内，B＝多方标注，C＝待验证。已过期的码不进这张表，单独在每款游戏页的「过期存档」里。</p>
+</div></section>
+<section><div class="wrap">
+  <div class="filter-bar" id="chips"><button class="chip-btn on" data-f="all">全部</button></div>
+  <label class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜游戏或兑换码…" aria-label="搜索兑换码"></label>
+  <div class="table-wrap" style="margin-top:18px">
+    <table class="codes-table"><thead><tr><th>游戏</th><th>兑换码</th><th>奖励</th><th>有效期</th><th>级别</th></tr></thead><tbody id="tb"></tbody></table>
+  </div>
+  <div class="lvl-legend"><span><span class="lvl lvl-a">A</span> 官方公告且窗口内</span><span><span class="lvl lvl-b">B</span> 多方标注、官方未单独公告</span><span><span class="lvl lvl-c">C</span> 单一来源，先试后信</span></div>
+  <div class="note" style="margin-top:24px"><p><b>找不到想兑的码？</b>先确认服务器是否匹配，再看该游戏页的「已过期」表——很多“最新码”其实早就关了。</p></div>
+  <div class="pager"><a href="index.html"><span>Index</span>← 返回首页</a><a href="game.html?g=starrail"><span>Guide</span>星铁 4.8 攻略 →</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="foot-grid">
+  <div><div class="foot-brand">兑换码总站<small>CODE ARCHIVE · SINCE 2026.12</small></div>
+  <p class="foot-note">非官方粉丝整理。每条码均标注出处与核验日期；<b>不写“百分百有效”</b>，只写能核对的。</p></div>
+  <a class="to-top" href="#top">回到顶部 ↑</a>
+</div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/games-data.js"></script>
+<script src="assets/copy.js" defer></script>
+<script>
+(function(){
+  var G=window.GAMES,tb=document.getElementById('tb'),chips=document.getElementById('chips'),q=document.getElementById('q');
+  var ids=Object.keys(G),total=0;
+  ids.forEach(function(id){
+    var g=G[id],n=g.codes.length;total+=n;
+    var b=document.createElement('button');b.className='chip-btn';b.dataset.f=id;b.textContent=g.name+' '+n;chips.appendChild(b);
+  });
+  document.getElementById('total').textContent=total;
+  ids.forEach(function(id){
+    var g=G[id];
+    g.codes.forEach(function(c){
+      var tr=document.createElement('tr');tr.dataset.game=id;tr.dataset.text=(g.name+' '+c[0]+' '+c[1]).toLowerCase();
+      tr.innerHTML='<td>'+g.name+'</td><td data-c="'+c[0]+'">'+c[0]+'</td><td>'+c[1]+'</td><td>'+c[2]+'</td><td><span class="lvl lvl-'+c[3].toLowerCase()+'">'+c[3]+'</span></td>';
+      tb.appendChild(tr);
+    });
+  });
+  function apply(){
+    var f=chips.querySelector('.on').dataset.f,k=(q.value||'').trim().toLowerCase(),shown=0;
+    [].forEach.call(tb.rows,function(r){
+      var ok=(f==='all'||r.dataset.game===f)&&(!k||r.dataset.text.indexOf(k)>-1);
+      r.hidden=!ok;if(ok)shown++;
+    });
+  }
+  chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(chips.children,function(x){x.classList.remove('on')});b.classList.add('on');apply();});
+  q.addEventListener('input',apply);
+})();
+</script>
+</body>
+</html>
